@@ -1,0 +1,56 @@
+{
+  "contract": {
+    "id": "s",
+    "product": "s",
+    "planned": "i",
+    "maximum": "i",
+    "lot": "i",
+    "rank": "i",
+    "rolls": "a",
+    "pairs": "a"
+  },
+  "receipt": {
+    "id": "s",
+    "contract": "s",
+    "rev": "i",
+    "barrels": "i"
+  },
+  "terms": {
+    "contract": "s",
+    "old": "i",
+    "new": "i",
+    "pct": "i"
+  },
+  "fix": {
+    "day": "i",
+    "version": "i",
+    "price": "i",
+    "final": "b"
+  },
+  "suggest": {
+    "id": "s",
+    "contract": "s",
+    "month": "s",
+    "delta": "i",
+    "next": "s"
+  },
+  "fill": {
+    "id": "s",
+    "request": "s",
+    "month": "s",
+    "delta": "i",
+    "price": "i",
+    "fee": "i",
+    "terminal": "b"
+  },
+  "invoice": {
+    "id": "s",
+    "contract": "s",
+    "day": "i",
+    "cents": "i"
+  },
+  "future": {
+    "month": "s",
+    "last": "i"
+  }
+}
